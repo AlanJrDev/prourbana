@@ -207,8 +207,6 @@ export const portfolio = {
   lead: 'Conheça alguns dos trabalhos desenvolvidos pela ProUrbana em levantamentos, projetos, obras e regularização.',
   items: [
     { src: '/images/portfolio-01.webp', title: 'Regularização de matrícula — vistoria e georreferenciamento', tag: 'Regularização' },
-    { src: '/images/portfolio-10.webp', title: 'Urbanização — estudo de implantação', tag: 'Urbanismo' },
-    { src: '/images/portfolio-13.webp', title: 'Distrito logístico — estudo aéreo de implantação', tag: 'Urbanismo' },
     { src: '/images/portfolio-06.webp', title: 'Edifício comercial — implantação noturna', tag: 'Arquitetura' },
     { src: '/images/portfolio-11.webp', title: 'Levantamento cadastral — implantação cotada', tag: 'Levantamentos' },
     { src: '/images/portfolio-09.webp', title: 'Edifício residencial — pavimento tipo', tag: 'Arquitetura' },
